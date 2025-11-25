@@ -1,0 +1,68 @@
+# --- Node ---
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# --- Vite ---
+dist/
+dist-ssr/
+*.local
+
+# Vite cache
+.vite/
+.vite_cache/
+vite.config.ts.timestamp*
+vite.config.js.timestamp*
+
+# --- TypeScript ---
+*.tsbuildinfo
+tsconfig.tsbuildinfo
+
+# --- Logs ---
+logs/
+*.log
+*.log.*
+log.txt
+
+# --- Environment files ---
+.env
+.env.*
+!.env.example
+
+# --- Editors ---
+.vscode/
+.idea/
+*.swp
+
+# --- OS Files ---
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# Linux
+*~
+.cache/
+
+# --- Build Output ---
+build/
+out/
+
+# --- Coverage ---
+coverage/
+*.lcov
+
+# --- Misc ---
+*.pem
+*.crt
+*.key
